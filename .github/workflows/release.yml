@@ -1,0 +1,37 @@
+name: Publish Release
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    if: github.actor == github.repository_owner
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Verify syntax and pack plugin
+        run: |
+          npm run check
+          mkdir -p dist
+          npm pack --pack-destination dist
+
+      - name: Create GitHub Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TGZ_FILE=$(ls dist/*.tgz | head -n 1)
+          gh release create "${GITHUB_REF_NAME}" "${TGZ_FILE}" \
+            --title "dsh-weather ${GITHUB_REF_NAME} · 输入框四季天气联动插件" \
+            --notes-file .github/RELEASE_NOTES.md

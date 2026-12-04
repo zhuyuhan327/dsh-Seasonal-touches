@@ -15,6 +15,8 @@
 
 ## 安装
 
+可直接从 [GitHub Releases](https://github.com/zhuyuhan327/dsh-Seasonal-touches/releases) 下载打包好的 `.tgz` 安装包，或参考下方步骤从源码打包。
+
 使用 DeepSeek Harness `0.2.2-rc.5`。先启动桌面应用一次，再从托盘完全退出。用桌面应用自带的 `dsh` 命令安装本地包，然后重新打开应用。
 
 ```powershell
