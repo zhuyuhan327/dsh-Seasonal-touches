@@ -2,6 +2,13 @@
 
 基于本地月份，在 DeepSeek Harness 输入框上方与输入框本体呈现四季天气及打字联动动效。
 
+### 本次更新（v0.1.1）
+
+- **包名与插件 id 改为 `dsh-seasonal-touches`**（原 `dsh-weather` 在 npm 上已被他人占用，且与仓库名不一致）。从 v0.1.0 升级请先移除旧插件再安装本版：`dsh plugin --profile <profile> remove dsh-weather`。
+- 打包元数据补齐：`package.json` 现在声明 `repository`、`homepage`、`bugs` 与 `author`，发布包与仓库地址一一对应。
+- 发布产物与仓库源码对齐：v0.1.0 的附件在补元数据之前打包，清单与仓库 HEAD 不一致，此版重新打包。
+- 动效、设置项与交互均无行为变更。
+
 ### 四季效果一览
 
 - **春 · 枝头含苞 → 键落生花（3–5 月）**：渐变缺口樱花瓣与微光花尘随风飘落，部分花瓣停歇在输入框顶沿；输入框四角轻攀水彩樱枝与花蕾，打字时沿圆角边框荡开柔粉流光，唤醒花蕾层层绽放为五瓣樱花并震落零星樱瓣。
@@ -13,14 +20,14 @@
 
 - 完整支持深色 / 浅色主题自适应、中文输入法（IME）敲击响应、鼠标轻拂微风交互。
 - 严格约束在边框与外缘，不遮挡文字与工具栏按钮；兼容 `prefers-reduced-motion` 与 `forced-colors`。
-- 零外部运行时依赖，使用高 DPI 离屏精灵缓存保持极低 CPU 占用。
+- 运行时只依赖宿主自带的 `@deepseek-ai/schemastery`，其余全部为插件自有代码；使用高 DPI 离屏精灵缓存保持极低 CPU 占用。
 
 ### 安装方式
 
-下载下方附件 `dsh-weather-0.1.0.tgz` 后，退出 DeepSeek Harness 桌面端并在终端执行：
+下载下方附件 `dsh-seasonal-touches-0.1.1.tgz` 后，退出 DeepSeek Harness 桌面端并在终端执行：
 
 ```powershell
-dsh plugin --profile desktop add "你的路径\dsh-weather-0.1.0.tgz"
+dsh plugin --profile desktop add "你的路径\dsh-seasonal-touches-0.1.1.tgz"
 ```
 
 使用 Web 版时将 `desktop` 改为 `web` 即可。

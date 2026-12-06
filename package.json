@@ -1,11 +1,16 @@
 {
-  "name": "dsh-weather",
-  "version": "0.1.0",
+  "name": "dsh-seasonal-touches",
+  "version": "0.1.1",
   "description": "Seasonal weather around the DeepSeek Harness composer",
   "license": "MIT",
+  "author": "zhuyuhan327",
   "repository": {
     "type": "git",
-    "url": "https://github.com/zhuyuhan327/dsh-Seasonal-touches.git"
+    "url": "git+https://github.com/zhuyuhan327/dsh-Seasonal-touches.git"
+  },
+  "homepage": "https://github.com/zhuyuhan327/dsh-Seasonal-touches#readme",
+  "bugs": {
+    "url": "https://github.com/zhuyuhan327/dsh-Seasonal-touches/issues"
   },
   "type": "module",
   "exports": {

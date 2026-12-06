@@ -33,5 +33,5 @@ jobs:
         run: |
           TGZ_FILE=$(ls dist/*.tgz | head -n 1)
           gh release create "${GITHUB_REF_NAME}" "${TGZ_FILE}" \
-            --title "dsh-weather ${GITHUB_REF_NAME} · 输入框四季天气联动插件" \
+            --title "dsh-seasonal-touches ${GITHUB_REF_NAME} · 输入框四季天气联动插件" \
             --notes-file .github/RELEASE_NOTES.md

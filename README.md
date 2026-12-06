@@ -22,13 +22,13 @@
 使用 DeepSeek Harness `0.2.2-rc.5`。先启动桌面应用一次，再从托盘完全退出。用桌面应用自带的 `dsh` 命令安装本地包，然后重新打开应用。
 
 ```powershell
-dsh plugin --profile desktop add "D:\dsh-weather\dist\dsh-weather-0.1.0.tgz"
+dsh plugin --profile desktop add "D:\dsh-weather\dist\dsh-seasonal-touches-0.1.1.tgz"
 ```
 
 本机的桌面命令位于 `D:\dsh\resources\runtime\cli\bin\dsh.cmd`。若终端找不到 `dsh`，可直接在 PowerShell 运行以下命令。
 
 ```powershell
-& 'D:\dsh\resources\runtime\cli\bin\dsh.cmd' plugin --profile desktop add 'D:\dsh-weather\dist\dsh-weather-0.1.0.tgz'
+& 'D:\dsh\resources\runtime\cli\bin\dsh.cmd' plugin --profile desktop add 'D:\dsh-weather\dist\dsh-seasonal-touches-0.1.1.tgz'
 ```
 
 使用 Web 版时，将命令中的 `desktop` 改为 `web`，再启动或重启 `dsh web`。两个 profile 的插件安装独立。
@@ -41,7 +41,7 @@ New-Item -ItemType Directory -Force dist | Out-Null
 npm pack --pack-destination dist
 ```
 
-插件通过 `conversation.input.overlay` 和 `settings.general.item` 注册动效与设置入口。[Harness 插槽文档](https://github.com/deepseek-ai/deepseek-harness/blob/master/docs/subsystems/slots.md)
+发布包名为 `dsh-seasonal-touches`，插件在 profile 补丁层里的 `id` 与 `name` 同名。插件通过 `conversation.input.overlay` 和 `settings.general.item` 注册动效与设置入口。[Harness 插槽文档](https://github.com/deepseek-ai/deepseek-harness/blob/master/docs/subsystems/slots.md)
 
 ## 开源协议与贡献说明
 

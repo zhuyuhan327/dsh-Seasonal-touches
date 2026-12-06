@@ -1,10 +1,10 @@
 // The Harness browser loader runs this lazy CommonJS factory with its own React.
 window.__ModuleLoader__.load({
-  id: 'dsh-weather',
+  id: 'dsh-seasonal-touches',
   factory(require) {
     const React = require('react');
     const { createElement: h, useEffect, useId, useRef, useState, useSyncExternalStore } = React;
-    const ID = 'dsh-weather';
+    const ID = 'dsh-seasonal-touches';
     const SKY = 120;
     const RIM = 10;
     const BLEED = 8;

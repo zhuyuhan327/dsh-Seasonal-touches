@@ -1,6 +1,6 @@
 import z from '@deepseek-ai/schemastery';
 
-export const name = 'dsh-weather';
+export const name = 'dsh-seasonal-touches';
 export const Config = z.object({
   enabled: z.boolean().default(true).volatile(),
 });
